@@ -1,0 +1,1 @@
+body{margin:0;font-family:Arial,sans-serif}.category-btn{cursor:pointer;background-color:#272727;border-radius:8px;padding:8px 18px}.category-btn:hover{background-color:#555}.video-card{cursor:pointer;transition:transform .2s}.video-card:hover{transform:scale(1.02)}.like-btn{transition:all .3s}.like-btn.liked{color:#fff;background-color:#dc2626}
