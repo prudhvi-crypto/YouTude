@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <button class="icon-btn" id="menuBtn" aria-label="Menu" type="button">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <path fill="currentColor" d="M3 18h18v-2H3v2zm0-5h18v-2H3v2zm0-7v2h18V6H3z"></path>
+                </svg>
+            </button>
+            <a href="#" class="logo" id="logoBtn" aria-label="YouTube Home">
+                <svg viewBox="0 0 90 20" width="90" height="20" class="logo-svg">
+                    <g>
+                        <path fill="#FF0000" d="M27.9727 3.12324C27.6435 1.89131 26.6748 0.922587 25.4429 0.593366C23.2197 0 14.285 0 14.285 0C14.285 0 5.35042 0 3.12723 0.593366C1.8953 0.922587 0.926578 1.89131 0.597356 3.12324C0 5.34642 0 10 0 10C0 10 0 14.6536 0.597356 16.8768C0.926578 18.1087 1.8953 19.0774 3.12723 19.4066C5.35042 20 14.285 20 14.285 20C14.285 20 23.2197 20 25.4429 19.4066C26.6748 19.0774 27.6435 18.1087 27.9727 16.8768C28.5701 14.6536 28.5701 10 28.5701 10C28.5701 10 28.5677 5.34642 27.9727 3.12324Z"></path>
+                        <path fill="white" d="M11.4253 14.2854L18.8477 10.0004L11.4253 5.71533V14.2854Z"></path>
+                    </g>
+                    <g fill="#fff">
+                        <path d="M34.6024 13.0036L31.3945 1.41846H34.1932L36.2074 8.47527C36.3982 9.18769 36.5697 9.94661 36.7219 10.7521H36.7805C36.886 10.1944 37.0768 9.4355 37.3529 8.47527L39.3869 1.41846H42.1856L38.958 13.0036V18.581H34.6024V13.0036Z"></path>
+                        <path d="M41.2719 18.5815L44.0873 16.9832C44.3059 17.3104 44.6479 17.6876 45.1134 18.1148C45.5789 18.542 46.1179 18.7556 46.7304 18.7556C47.3429 18.7556 47.8287 18.5553 48.1879 18.1546C48.5471 17.7539 48.7267 17.2366 48.7267 16.6029C48.7267 16.1403 48.5923 15.735 48.3236 15.3871C48.0548 15.0391 47.5074 14.5755 46.6813 13.9963L45.442 13.1948C44.4818 12.5076 43.795 11.857 43.3817 11.2428C42.9684 10.6286 42.7617 9.94194 42.7617 9.18299C42.7617 8.25359 43.0909 7.47155 43.7494 6.83691C44.4079 6.20227 45.2492 5.88495 46.2734 5.88495C47.2976 5.88495 48.1099 6.07724 48.7103 6.4618C49.3108 6.84637 49.7614 7.34037 50.062 7.94384L47.3769 9.6129C47.2251 9.31234 47.0029 9.06905 46.7104 8.88296C46.4179 8.69688 46.0547 8.60383 45.6208 8.60383C45.1869 8.60383 44.8406 8.73132 44.5819 8.98629C44.3232 9.24126 44.1938 9.56842 44.1938 9.96777C44.1938 10.3892 44.3475 10.7639 44.6549 11.0919C44.9622 11.4199 45.5157 11.8704 46.3154 12.4433L47.4353 13.2466C48.5923 14.079 49.3708 14.8326 49.7709 15.5074C50.171 16.1822 50.3711 16.917 50.3711 17.7118C50.3711 18.7436 49.9996 19.5956 49.2567 20.2679C48.5138 20.9402 47.5434 21.2764 46.3455 21.2764C45.1476 21.2764 44.1459 20.9712 43.3404 20.3608C42.5349 19.7504 41.8873 19.1846 41.3976 18.6633L41.2719 18.5815Z"></path>
+                        <path d="M56.602 18.729C55.8122 18.729 55.1059 18.5575 54.4832 18.2146C53.8606 17.8716 53.383 17.3892 53.0505 16.7673C52.718 16.1455 52.5518 15.418 52.5518 14.5848V13.3654C52.5518 12.5322 52.718 11.8047 53.0505 11.1829C53.383 10.561 53.8606 10.0786 54.4832 9.73563C55.1059 9.39267 55.8122 9.22119 56.602 9.22119C57.3919 9.22119 58.0982 9.39267 58.7208 9.73563C59.3435 10.0786 59.8211 10.561 60.1536 11.1829C60.4861 11.8047 60.6523 12.5322 60.6523 13.3654V14.5848C60.6523 15.418 60.4861 16.1455 60.1536 16.7673C59.8211 17.3892 59.3435 17.8716 58.7208 18.2146C58.0982 18.5575 57.3919 18.729 56.602 18.729ZM58.2537 14.23C58.2537 13.5879 58.1402 13.1089 57.9132 12.793C57.6862 12.4771 57.3106 12.3191 56.7864 12.3191C56.2622 12.3191 55.8866 12.4771 55.6596 12.793C55.4326 13.1089 55.3191 13.5879 55.3191 14.23V14.7031C55.3191 15.3452 55.4326 15.8242 55.6596 16.1401C55.8866 16.456 56.2622 16.614 56.7864 16.614C57.3106 16.614 57.6862 16.456 57.9132 16.1401C58.1402 15.8242 58.2537 15.3452 58.2537 14.7031V14.23Z"></path>
+                        <path d="M64.6309 18.729C63.8411 18.729 63.1348 18.5575 62.5121 18.2146C61.8895 17.8716 61.4119 17.3892 61.0794 16.7673C60.7469 16.1455 60.5807 15.418 60.5807 14.5848V13.3654C60.5807 12.5322 60.7469 11.8047 61.0794 11.1829C61.4119 10.561 61.8895 10.0786 62.5121 9.73563C63.1348 9.39267 63.8411 9.22119 64.6309 9.22119C65.4207 9.22119 66.1271 9.39267 66.7497 9.73563C67.3723 10.0786 67.8499 10.561 68.1824 11.1829C68.5149 11.8047 68.6811 12.5322 68.6811 13.3654V14.5848C68.6811 15.418 68.5149 16.1455 68.1824 16.7673C67.8499 17.3892 67.3723 17.8716 66.7497 18.2146C66.1271 18.5575 65.4207 18.729 64.6309 18.729ZM66.2826 14.23C66.2826 13.5879 66.1691 13.1089 65.9421 12.793C65.7151 12.4771 65.3395 12.3191 64.8153 12.3191C64.2911 12.3191 63.9155 12.4771 63.6885 12.793C63.4615 13.1089 63.348 13.5879 63.348 14.23V14.7031C63.348 15.3452 63.4615 15.8242 63.6885 16.1401C63.9155 16.456 64.2911 16.614 64.8153 16.614C65.3395 16.614 65.7151 16.456 65.9421 16.1401C66.1691 15.8242 66.2826 15.3452 66.2826 14.7031V14.23Z"></path>
+                        <path d="M71.3082 18.581H69.0078V1.41846H71.3082V18.581Z"></path>
+                        <path d="M77.2958 18.729C76.3729 18.729 75.5481 18.5439 74.8214 18.1738C74.0947 17.8036 73.5289 17.2699 73.124 16.5725C72.7192 15.8752 72.5167 15.0348 72.5167 14.0513V13.3654C72.5167 12.3019 72.7126 11.4238 73.1043 10.731C73.496 10.0383 74.0617 9.51468 74.8015 9.16018C75.5413 8.80568 76.403 8.62842 77.3865 8.62842C78.3701 8.62842 79.214 8.80472 79.9182 9.15731C80.6224 9.5099 81.162 10.0243 81.5371 10.7005C81.9122 11.3768 82.0998 12.2159 82.0998 13.218V14.2994H74.8377C74.897 15.1815 75.208 15.8479 75.7707 16.2986C76.3335 16.7493 77.0657 16.9746 77.9674 16.9746C78.584 16.9746 79.086 16.8752 79.4733 16.6763C79.8606 16.4774 80.1921 16.2166 80.4677 15.8938L82.0204 17.3374C81.6392 17.8567 81.1134 18.2926 80.4432 18.6452C79.7729 18.9977 78.9013 19.174 77.8283 19.174L77.2958 18.729ZM79.7803 12.8125C79.7803 12.2548 79.6546 11.8081 79.4031 11.4723C79.1516 11.1366 78.776 10.9687 78.2763 10.9687C77.7766 10.9687 77.3761 11.1402 77.0749 11.4831C76.7736 11.8261 76.593 12.2693 76.5331 12.8125H79.7803Z"></path>
+                        <path d="M84.6851 8.90167L84.546 9.78919C84.1257 9.44623 83.6034 9.18046 82.9791 8.99187C82.3547 8.80328 81.7223 8.70898 81.0819 8.70898C80.0944 8.70898 79.2337 8.89757 78.4999 9.27476C77.7661 9.65195 77.1993 10.1982 76.7995 10.9136C76.3997 11.6289 76.1998 12.4729 76.1998 13.4455V14.3289C76.1998 15.3015 76.3997 16.1455 76.7995 16.8609C77.1993 17.5762 77.7661 18.1225 78.4999 18.4997C79.2337 18.8769 80.0944 19.0654 81.0819 19.0654C81.7223 19.0654 82.3547 18.9711 82.9791 18.7826C83.6034 18.594 84.1257 18.3282 84.546 17.9853L84.6851 18.8728H86.9855V8.90167H84.6851ZM84.546 14.7031C84.546 15.3452 84.4096 15.8242 84.1367 16.1401C83.8638 16.456 83.4633 16.614 82.9352 16.614C82.4071 16.614 82.0066 16.456 81.7337 16.1401C81.4608 15.8242 81.3244 15.3452 81.3244 14.7031V13.3654C81.3244 12.7233 81.4608 12.2443 81.7337 11.9284C82.0066 11.6125 82.4071 11.4545 82.9352 11.4545C83.4633 11.4545 83.8638 11.6125 84.1367 11.9284C84.4096 12.2443 84.546 12.7233 84.546 13.3654V14.7031Z"></path>
+                    </g>
+                </svg>
+            </a>
+        </div>
+
+        <div class="header-center">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search" autocomplete="off">
+                <button class="search-btn" onclick="searchVideos()" aria-label="Search" type="button">
+                    <svg viewBox="0 0 24 24" width="24" height="24">
+                        <path fill="currentColor" d="M20.87 20.17l-5.59-5.59C16.35 13.35 17 11.75 17 10c0-3.87-3.13-7-7-7s-7 3.13-7 7 3.13 7 7 7c1.75 0 3.35-.65 4.58-1.71l5.59 5.59.7-.7zM10 16c-3.31 0-6-2.69-6-6s2.69-6 6-6 6 2.69 6 6-2.69 6-6 6z"></path>
+                    </svg>
+                </button>
+            </div>
+            <button class="icon-btn voice-btn" id="voiceBtn" aria-label="Search with your voice" type="button">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <path fill="currentColor" d="M12 3c-1.66 0-3 1.34-3 3v5c0 1.66 1.34 3 3 3s3-1.34 3-3V6c0-1.66-1.34-3-3-3zm6.5 9c0 3.03-2.47 5.5-5.5 5.5S7.5 15.03 7.5 12H6c0 3.53 2.61 6.43 6 6.92V22h2v-3.08c3.39-.49 6-3.39 6-6.92h-1.5z"></path>
+                </svg>
+            </button>
+        </div>
+
+        <div class="header-right">
+            <div class="auth-only hidden" id="authOnlyActions">
+                <div class="menu-wrap">
+                    <button class="icon-btn" id="createBtn" aria-label="Create" type="button">
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path fill="currentColor" d="M14 13h-3v3H9v-3H6v-2h3V8h2v3h3v2zm5-11H5c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2zm0 14H5V4h14v12z"></path>
+                        </svg>
+                    </button>
+                    <div class="dropdown" id="createMenu">
+                        <button type="button" data-action="upload">Upload video</button>
+                        <button type="button" data-action="go-live">Go live</button>
+                        <button type="button" data-action="create-post">Create post</button>
+                    </div>
+                </div>
+                <div class="menu-wrap">
+                    <button class="icon-btn" id="notifBtn" aria-label="Notifications" type="button">
+                        <span class="badge" id="notifBadge">3</span>
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path fill="currentColor" d="M10 20h4c0 1.1-.9 2-2 2s-2-.9-2-2zm10-2.65V19H4v-1.65l2-1.88v-5.15C6 7.4 7.56 5.1 10 4.34v-.38c0-1.42 1.49-2.5 2.99-1.76.65.32 1.01 1.03 1.01 1.76v.39c2.44.75 4 3.06 4 5.98v5.15l2 1.87zm-1 .42l-2-1.88v-5.47c0-2.47-1.19-4.36-3.13-5.1-1.26-.53-2.64-.5-3.84.03C8.15 5.96 7 7.58 7 10.42v5.47l-2 1.88V18h14v-.23z"></path>
+                        </svg>
+                    </button>
+                    <div class="dropdown dropdown-wide" id="notifMenu">
+                        <div class="dropdown-title">Notifications</div>
+                        <div id="notifList"></div>
+                    </div>
+                </div>
+                <div class="menu-wrap">
+                    <button class="avatar-btn" id="accountBtn" aria-label="Account" type="button">P</button>
+                    <div class="dropdown" id="accountMenu">
+                        <div class="account-info">
+                            <strong id="accountName">Guest</strong>
+                            <span id="accountEmail">Not signed in</span>
+                        </div>
+                        <button type="button" id="signOutBtn">Sign out</button>
+                        <button type="button" data-view="your-videos">Your videos</button>
+                        <button type="button" data-view="liked">Liked videos</button>
+                    </div>
+                </div>
+            </div>
+            <button type="button" class="yt-signin-btn" id="headerSignInBtn">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <path fill="currentColor" d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 3c1.66 0 3 1.34 3 3s-1.34 3-3 3-3-1.34-3-3 1.34-3 3-3zm0 14.2c-2.5 0-4.71-1.28-6-3.22.03-1.99 4-3.08 6-3.08 1.99 0 5.97 1.09 6 3.08-1.29 1.94-3.5 3.22-6 3.22z"></path>
+                </svg>
+                <span>Sign in</span>
+            </button>
+        </div>
+    </header>
+
+    <div class="layout">
+        <aside class="sidebar" id="sidebar">
+            <nav class="sidebar-nav">
+                <button type="button" class="sidebar-item active" data-view="home">
+                    <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M4 21V10.08l8-6.96 8 6.96V21h-6v-6h-4v6H4z"></path></svg>
+                    <span>Home</span>
+                </button>
+                <button type="button" class="sidebar-item" data-view="shorts">
+                    <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M10 14.65v-5.3L15 12l-5 2.65zm7.77-4.33c-.77-.32-1.2-.5-1.2-.5L18 9.06c1.84-.96 2.53-3.23 1.56-5.06s-3.24-2.53-5.07-1.56L6 6.94c-1.29.68-2.07 2.05-2.07 3.52v7.08c0 2.21 1.79 4 4 4h7.12c1.29 0 2.5-.63 3.23-1.68.49-.71.77-1.56.77-2.44v-5.64l-.01-.01c-.02-.46-.38-.83-.84-.83-.17 0-.34.05-.49.14z"></path></svg>
+                    <span>Shorts</span>
+                </button>
+                <button type="button" class="sidebar-item" data-view="subscriptions">
+                    <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M10 18v-6l5 3-5 3zm7-15H7v1h10V3zm3 3H4v1h16V6zm2 3H2v12h20V9zM3 10h18v10H3V10z"></path></svg>
+                    <span>Subscriptions</span>
+                </button>
+
+                <hr class="sidebar-divider">
+
+                <p class="sidebar-heading">You</p>
+                <button type="button" class="sidebar-item" data-view="history">
+                    <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7zM12 3c-4.96 0-9 4.04-9 9s4.04 9 9 9 9-4.04 9-9-4.04-9-9-9m0-1c5.52 0 10 4.48 10 10s-4.48 10-10 10S2 17.52 2 12 6.48 2 12 2z"></path></svg>
+                    <span>History</span>
+                </button>
+                <button type="button" class="sidebar-item" data-view="playlists">
+                    <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="m10 8 6 4-6 4V8zm11-5v18H3V3h18zm-1 1H4v16h16V4z"></path></svg>
+                    <span>Playlists</span>
+                </button>
+                <button type="button" class="sidebar-item" data-view="your-videos">
+                    <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M10 9.35 15 12l-5 2.65zM12 6a54.36 54.36 0 0 0 10.3 1.01c.17 1.97.17 6.71 0 8.68C19.26 16.28 16 17.35 12 18c-4-.65-7.26-1.72-10.3-2.31-.17-1.97-.17-6.71 0-8.68A54.36 54.36 0 0 0 12 6m0-1C7.38 5.04 4.05 5.84 1.66 6.28 1.4 8.69 1.4 15.31 1.66 17.72 4.05 18.16 7.38 18.96 12 19c4.62-.04 7.95-.84 10.34-1.28.26-2.41.26-9.03 0-11.44C19.95 5.84 16.62 5.04 12 5z"></path></svg>
+                    <span>Your videos</span>
+                </button>
+                <button type="button" class="sidebar-item" data-view="watch-later">
+                    <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M14.97 16.95 10 13.87V7h2v5.76l4.03 2.49-1.06 1.7zM22 12c0 5.51-4.49 10-10 10S2 17.51 2 12h1c0 4.96 4.04 9 9 9s9-4.04 9-9-4.04-9-9-9C8.81 3 5.92 4.64 4.28 7.19c-.4.64-.73 1.35-.97 2.1l-.24.93-1.93-.5.24-.94c.27-.96.67-1.85 1.18-2.66C4.19 3.64 7.71 1.5 12 1.5c5.51 0 10 4.49 10 10.5z"></path></svg>
+                    <span>Watch later</span>
+                </button>
+                <button type="button" class="sidebar-item" data-view="liked">
+                    <svg viewBox="0 0 24 24" width="24" height="24"><path fill="currentColor" d="M18.77 11h-4.23l1.52-4.94C16.38 5.03 15.54 4 14.38 4c-.58 0-1.14.24-1.52.65L7 11H3v10h4v-1.14l1.14.86L16.43 21c.85 0 1.57-.54 1.83-1.32L22 13.14C22 11.92 20.96 11 19.77 11h-.99zM7 20H4v-8h3v8zm12.98-6.61L16.43 19H9v-7.61l5.6-6.06c.1-.1.23-.16.38-.16.26 0 .5.21.56.5L13.4 11h5.38c.35 0 .63.29.63.64v.04c0 .1-.02.2-.06.29l-.37 1.42z"></path></svg>
+                    <span>Liked videos</span>
+                </button>
+            </nav>
+        </aside>
+
+        <main class="main">
+            <section id="feedView">
+                <div class="page-header hidden" id="pageHeader">
+                    <h2 id="pageTitle">Home</h2>
+                    <button type="button" class="text-btn hidden" id="clearHistoryBtn">Clear all watch history</button>
+                </div>
+                <div class="chips" id="chips">
+                    <button class="chip active" data-category="All" type="button">All</button>
+                    <button class="chip" data-category="Music" type="button">Music</button>
+                    <button class="chip" data-category="Gaming" type="button">Gaming</button>
+                    <button class="chip" data-category="News" type="button">News</button>
+                    <button class="chip" data-category="Coding" type="button">Coding</button>
+                    <button class="chip" data-category="Movies" type="button">Movies</button>
+                    <button class="chip" data-category="Live" type="button">Live</button>
+                    <button class="chip" data-category="Podcasts" type="button">Podcasts</button>
+                </div>
+                <div class="video-grid" id="videoContainer"></div>
+                <div class="shorts-rail hidden" id="shortsRail"></div>
+                <div class="playlists-grid hidden" id="playlistsGrid"></div>
+                <p id="noResults" class="no-results hidden">No results found</p>
+            </section>
+
+            <section id="watchView" class="watch-view hidden">
+                <div class="watch-layout">
+                    <div class="watch-primary">
+                        <div class="player" id="player">
+                            <video id="playerVideo" controls playsinline poster=""></video>
+                        </div>
+                        <h1 class="watch-title" id="watchTitle"></h1>
+                        <div class="watch-actions-row">
+                            <div class="channel-row">
+                                <img class="channel-avatar lg" id="watchAvatar" alt="">
+                                <div>
+                                    <p class="channel-name strong" id="watchChannel"></p>
+                                    <p class="video-stats" id="watchSubs">1.2M subscribers</p>
+                                </div>
+                                <button type="button" class="subscribe-btn" id="subscribeBtn">Subscribe</button>
+                            </div>
+                            <div class="action-btns">
+                                <button type="button" class="pill-btn" id="likeBtn">👍 <span id="likeCount">0</span></button>
+                                <button type="button" class="pill-btn" id="dislikeBtn">👎</button>
+                                <button type="button" class="pill-btn" id="watchLaterBtn">⏰ Watch later</button>
+                                <button type="button" class="pill-btn" id="shareBtn">↗ Share</button>
+                            </div>
+                        </div>
+                        <div class="watch-desc" id="watchDesc"></div>
+                        <div class="comments">
+                            <h3><span id="commentCount">0</span> Comments</h3>
+                            <form class="comment-form" id="commentForm">
+                                <input type="text" id="commentInput" placeholder="Add a comment..." required>
+                                <button type="submit">Comment</button>
+                            </form>
+                            <div id="commentsList"></div>
+                        </div>
+                    </div>
+                    <aside class="watch-sidebar" id="relatedVideos"></aside>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <div class="modal hidden" id="uploadModal">
+        <div class="modal-card">
+            <div class="modal-head">
+                <h3>Upload video</h3>
+                <button type="button" class="icon-btn" id="closeUploadBtn" aria-label="Close">✕</button>
+            </div>
+            <form id="uploadForm">
+                <label>Title<input type="text" id="uploadTitle" required placeholder="Video title"></label>
+                <label>Channel<input type="text" id="uploadChannel" required placeholder="Your channel name"></label>
+                <label>Category
+                    <select id="uploadCategory">
+                        <option>Coding</option>
+                        <option>Music</option>
+                        <option>Gaming</option>
+                        <option>News</option>
+                        <option>Movies</option>
+                        <option>Live</option>
+                        <option>Podcasts</option>
+                    </select>
+                </label>
+                <label>Video file
+                    <input type="file" id="uploadVideoFile" accept="video/*" required>
+                </label>
+                <label>Thumbnail URL (optional)<input type="url" id="uploadThumb" placeholder="https://..."></label>
+                <button type="submit" class="primary-btn">Publish</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="auth-modal hidden" id="authModal">
+        <div class="auth-card">
+            <button type="button" class="auth-close" id="closeAuthBtn" aria-label="Close">✕</button>
+            <div class="google-mark" aria-hidden="true">
+                <span class="g-blue">G</span>
+            </div>
+            <h2 id="authTitle">Sign in</h2>
+            <p class="auth-sub" id="authSubtitle">to continue to YouTube</p>
+
+            <form id="authEmailStep">
+                <label class="auth-field">
+                    <input type="email" id="authEmail" required autocomplete="username" placeholder=" ">
+                    <span>Email or phone</span>
+                </label>
+                <p class="auth-error hidden" id="authEmailError"></p>
+                <div class="auth-actions">
+                    <button type="button" class="auth-link" id="createAccountLink">Create account</button>
+                    <button type="submit" class="auth-next">Next</button>
+                </div>
+            </form>
+
+            <form id="authPasswordStep" class="hidden">
+                <button type="button" class="auth-chip" id="authEmailChip"></button>
+                <label class="auth-field">
+                    <input type="password" id="authPassword" required autocomplete="current-password" placeholder=" ">
+                    <span>Enter your password</span>
+                </label>
+                <p class="auth-error hidden" id="authPasswordError"></p>
+                <div class="auth-actions">
+                    <button type="button" class="auth-link" id="authBackBtn">Back</button>
+                    <button type="submit" class="auth-next">Next</button>
+                </div>
+            </form>
+
+            <form id="authSignupStep" class="hidden">
+                <label class="auth-field">
+                    <input type="text" id="signupName" required autocomplete="name" placeholder=" ">
+                    <span>Name</span>
+                </label>
+                <label class="auth-field">
+                    <input type="email" id="signupEmail" required autocomplete="email" placeholder=" ">
+                    <span>Email</span>
+                </label>
+                <label class="auth-field">
+                    <input type="password" id="signupPassword" required minlength="6" autocomplete="new-password" placeholder=" ">
+                    <span>Password</span>
+                </label>
+                <p class="auth-hint">Use 6 or more characters</p>
+                <p class="auth-error hidden" id="authSignupError"></p>
+                <div class="auth-actions">
+                    <button type="button" class="auth-link" id="backToSignInLink">Sign in instead</button>
+                    <button type="submit" class="auth-next">Create</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <div class="toast hidden" id="toast"></div>
+    <script src="script.js"></script>
+</body>
+</html>
