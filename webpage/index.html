@@ -1,13 +1,140 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>webpage</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-gray-950 text-white">
+
+    <!-- Navbar -->
+    <nav class="flex items-center justify-between p-4 bg-gray-900">
+
+        <h1 class="text-2xl font-bold text-red-600">
+            ▶ YouTube
+        </h1>
+
+        <div class="flex">
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search"
+                class="px-4 py-2 rounded-l-full text-black w-64"
+            >
+
+            <button
+                onclick="searchVideos()"
+                class="bg-gray-700 px-5 rounded-r-full">
+                🔍
+            </button>
+        </div>
+
+        <button class="bg-red-600 px-4 py-2 rounded-full">
+            Sign In
+        </button>
+
+    </nav>
+
+    <div class="flex">
+
+        <!-- Sidebar -->
+        <aside class="w-52 min-h-screen bg-gray-900 p-4">
+
+            <div class="space-y-5">
+                <p>🏠 Home</p>
+                <p>🎬 Shorts</p>
+                <p>📺 Subscriptions</p>
+                <hr>
+                <p>📚 History</p>
+                <p>👍 Liked Videos</p>
+                <p>⏰ Watch Later</p>
+            </div>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="flex-1 p-6">
+
+            <div class="flex gap-3 mb-6 flex-wrap">
+                <button class="category-btn">All</button>
+                <button class="category-btn">Music</button>
+                <button class="category-btn">Gaming</button>
+                <button class="category-btn">News</button>
+                <button class="category-btn">Coding</button>
+                <button class="category-btn">Movies</button>
+            </div>
+
+            <!-- Video Cards -->
+            <div id="videoContainer"
+                class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                <div class="video-card">
+                    <img src="https://picsum.photos/400/220?random=1"
+                        class="rounded-xl w-full">
+                    <h3 class="font-bold mt-3">Learn HTML From Scratch</h3>
+                    <p class="text-gray-400 text-sm">Code Academy</p>
+                    <p class="text-gray-400 text-sm">120K views</p>
+                </div>
+
+                <div class="video-card">
+                    <img src="https://picsum.photos/400/220?random=2"
+                        class="rounded-xl w-full">
+                    <h3 class="font-bold mt-3">JavaScript Full Course</h3>
+                    <p class="text-gray-400 text-sm">Programming World</p>
+                    <p class="text-gray-400 text-sm">250K views</p>
+                </div>
+
+                <div class="video-card">
+                    <img src="https://picsum.photos/400/220?random=3"
+                        class="rounded-xl w-full">
+                    <h3 class="font-bold mt-3">Tailwind CSS Tutorial</h3>
+                    <p class="text-gray-400 text-sm">Web Development</p>
+                    <p class="text-gray-400 text-sm">90K views</p>
+                </div>
+
+                <div class="video-card">
+                    <img src="https://picsum.photos/400/220?random=4"
+                        class="rounded-xl w-full">
+                    <h3 class="font-bold mt-3">React JS Tutorial</h3>
+                    <p class="text-gray-400 text-sm">Frontend Master</p>
+                    <p class="text-gray-400 text-sm">180K views</p>
+                </div>
+
+                <div class="video-card">
+                    <img src="https://picsum.photos/400/220?random=5"
+                        class="rounded-xl w-full">
+                    <h3 class="font-bold mt-3">Git and GitHub Tutorial</h3>
+                    <p class="text-gray-400 text-sm">Tech Learning</p>
+                    <p class="text-gray-400 text-sm">75K views</p>
+                </div>
+
+                <div class="video-card">
+                    <img src="https://picsum.photos/400/220?random=6"
+                        class="rounded-xl w-full">
+                    <h3 class="font-bold mt-3">CSS Complete Guide</h3>
+                    <p class="text-gray-400 text-sm">Coding School</p>
+                    <p class="text-gray-400 text-sm">300K views</p>
+                </div>
+
+            </div>
+
+            <p id="noResults" class="hidden text-center mt-10">
+                No videos found!
+            </p>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
 </html>

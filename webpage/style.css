@@ -1,0 +1,25 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.category-btn {
+    background-color: #272727;
+    padding: 8px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.category-btn:hover {
+    background-color: #555;
+}
+
+.video-card {
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.video-card:hover {
+    transform: scale(1.02);
+}
