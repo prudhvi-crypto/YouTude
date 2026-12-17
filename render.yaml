@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: youtude
+    runtime: node
+    plan: free
+    region: oregon
+    branch: Production
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
