@@ -23,3 +23,23 @@ function searchVideos() {
     document.getElementById("noResults").style.display =
         count === 0 ? "block" : "none";
 }
+function toggleLike(button) {
+
+    let countElement = button.querySelector(".like-count");
+
+    let count = Number(countElement.innerText);
+
+    if (button.classList.contains("liked")) {
+
+        count--;
+        button.classList.remove("liked");
+        button.innerHTML = `👍 Like <span class="like-count">${count}</span>`;
+
+    } else {
+
+        count++;
+        button.classList.add("liked");
+        button.innerHTML = `❤️ Liked <span class="like-count">${count}</span>`;
+
+    }
+}
