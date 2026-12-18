@@ -1,37 +1,73 @@
 
-import express from "express";
-import cors from "cors";
+const API_URL = "https://prudhvi-youtude-api-2026.onrender.com/api";
 
-import authRoutes from "./routes/auth.js";
-import videoRoutes from "./routes/videos.js";
-import commentRoutes from "./routes/comments.js";
-import userRoutes from "./routes/user.js";
-import notificationRoutes from "./routes/notifications.js";
-import { uploadsDir } from "./middleware/upload.js";
+const videoContainer = document.getElementById("videoContainer");
+const searchInput = document.getElementById("searchInput");
+const noResults = document.getElementById("noResults");
 
-const PORT = process.env.PORT || 5000;
+async function loadVideos(query = "", category = "All") {
+    try {
+        const params = new URLSearchParams({
+            q: query,
+            category: category
+        });
 
-const app = express();
+        const response = await fetch(`${API_URL}/videos?${params}`);
 
-app.use(cors());
-app.use(express.json({ limit: "2mb" }));
-app.use("/uploads", express.static(uploadsDir));
+        if (!response.ok) {
+            throw new Error("Failed to fetch videos");
+        }
 
-app.get("/api/health", (_req, res) => {
-  res.json({ ok: true, service: "youtude-backend" });
+        const data = await response.json();
+
+        displayVideos(data.videos);
+
+    } catch (error) {
+        console.error("Video loading error:", error);
+        videoContainer.innerHTML = "<p>Unable to load videos.</p>";
+    }
+}
+
+function displayVideos(videos) {
+    videoContainer.innerHTML = "";
+
+    noResults.style.display = videos.length ? "none" : "block";
+
+    videos.forEach(video => {
+        const card = document.createElement("div");
+        card.className = "video-card";
+
+        card.innerHTML = `
+            <img src="${video.thumb}" class="rounded-xl w-full">
+
+            <h3 class="font-bold mt-3">${video.title}</h3>
+
+            <p class="text-gray-400 text-sm">${video.channel}</p>
+
+            <p class="text-gray-400 text-sm">${video.views}</p>
+
+            <p class="text-gray-400 text-sm">${video.duration}</p>
+        `;
+
+        videoContainer.appendChild(card);
+    });
+}
+
+function searchVideos() {
+    loadVideos(searchInput.value.trim());
+}
+
+searchInput.addEventListener("keydown", event => {
+    if (event.key === "Enter") {
+        searchVideos();
+    }
 });
 
-app.use("/api/auth", authRoutes);
-app.use("/api/videos", videoRoutes);
-app.use("/api/comments", commentRoutes);
-app.use("/api/user", userRoutes);
-app.use("/api/notifications", notificationRoutes);
-
-app.use((err, _req, res, _next) => {
-  console.error(err);
-  res.status(500).json({ error: "Internal server error" });
+document.querySelectorAll(".category-btn").forEach(button => {
+    button.addEventListener("click", () => {
+        loadVideos(searchInput.value.trim(), button.innerText.trim());
+    });
 });
 
-app.listen(PORT, "0.0.0.0", () => {
-  console.log(`YouTude backend running on port ${PORT}`);
-});
+// Load videos when page opens
+loadVideos();
